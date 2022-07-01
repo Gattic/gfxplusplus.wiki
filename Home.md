@@ -5,6 +5,8 @@ Graphics++ (gfxpp) is a C++ GUI library. gfxpp is designed to work in a multi-th
 gfxpp contains the ability to print and type text.
 gfxpp also has fast real time graphing and is able to output various types of Graphs.
 
+[Whats Working](http://gattic.net/whats-working.html)
+
 ## GItems
 
 `GItem` is the base layer abstraction that all over are GUI related objects inherit from. `GItem` is made up of "Mini Components". Mini Components are described in a later section below.
