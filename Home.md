@@ -16,6 +16,20 @@ Examples that use `GItem`:
 * `GLayout`
 * `GPanel`
 
+Set Background to Image Component using `Image` class
+```
+shmea::GPointer<shmea::Image> newImage(new shmea::Image());
+newImage->LoadPNG("resources/ru.png");
+
+// Load button
+// RUImageComponent* imgTest = new RUImageComponent("resources/ru.png");
+RUImageComponent* imgTest = new RUImageComponent();
+imgTest->setWidth(400);
+imgTest->setHeight(400);
+imgTest->setBGImage(newImage);
+graphsLayout->addSubItem(imgTest);
+```
+
 ## Panels
 
 Every GUI panel must inherit from `GPanel`.
